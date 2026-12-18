@@ -1,0 +1,172 @@
+/* ==========================================================================
+   Apple-Inspired Design System Tokens
+   Light default (warm canvas + luminous cards + frosted vibrancy chrome)
+   Dark obsidian theme (layered slate + smoked glass + catch-light hairlines)
+   ========================================================================== */
+
+:root {
+  color-scheme: light;
+
+  /* Typography — Platform system stack with optical sizing */
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display",
+    "Helvetica Neue", system-ui, sans-serif;
+  --font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text",
+    "Helvetica Neue", system-ui, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Surface Hierarchy (Light) */
+  --bg-canvas: #f5f5f7;
+  --bg-surface: #ffffff;
+  --bg-surface-secondary: #fbfbfd;
+  --bg-surface-tertiary: #eef0f4;
+  --bg-hover: rgba(0, 0, 0, 0.036);
+  --bg-active: rgba(0, 0, 0, 0.065);
+  --bg-inset: rgba(118, 118, 128, 0.11);
+
+  /* Translucent Vibrancy Materials (Light) */
+  --glass-chrome-bg: rgba(250, 250, 252, 0.76);
+  --glass-popover-bg: rgba(255, 255, 255, 0.86);
+  --glass-drawer-bg: rgba(252, 252, 254, 0.92);
+  --glass-blur-chrome: blur(22px) saturate(185%);
+  --glass-blur-heavy: blur(32px) saturate(195%);
+  --scrim-bg: rgba(15, 23, 42, 0.24);
+
+  /* Hairlines & Catch-lights */
+  --border-subtle: rgba(0, 0, 0, 0.068);
+  --border-strong: rgba(0, 0, 0, 0.13);
+  --border-catchlight: rgba(255, 255, 255, 0.82);
+
+  /* Text Hierarchy (high legibility on light & frosted vibrancy) */
+  --text-primary: #1d1d1f;
+  --text-secondary: #515154;
+  --text-tertiary: #6e6e73;
+  --text-quaternary: #86868b;
+  --text-on-accent: #ffffff;
+
+  /* Curated Apple Semantic & Accent Palette (Light) */
+  --accent: #007aff;
+  --accent-hover: #0066d6;
+  --accent-soft: rgba(0, 122, 255, 0.11);
+  --accent-ring: rgba(0, 122, 255, 0.34);
+
+  --positive: #1f9d45;
+  --positive-soft: rgba(52, 199, 89, 0.13);
+  --warning: #c77700;
+  --warning-soft: rgba(255, 149, 0, 0.14);
+  --danger: #d7263d;
+  --danger-soft: rgba(255, 59, 48, 0.12);
+  --indigo: #5856d6;
+  --indigo-soft: rgba(88, 86, 214, 0.12);
+  --teal: #1c93ab;
+  --teal-soft: rgba(48, 176, 199, 0.14);
+  --purple: #9b3fd1;
+  --purple-soft: rgba(175, 82, 222, 0.13);
+
+  /* Context-aware Depth Shadows */
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.03), 0 8px 24px -10px rgba(0, 0, 0, 0.07);
+  --shadow-card-hover: 0 2px 6px rgba(0, 0, 0, 0.05), 0 14px 32px -12px rgba(0, 0, 0, 0.11);
+  --shadow-popover: 0 4px 12px rgba(0, 0, 0, 0.07), 0 20px 44px -12px rgba(0, 0, 0, 0.16);
+  --shadow-drawer: -12px 0 44px rgba(0, 0, 0, 0.14);
+  --shadow-pill: 0 1px 3px rgba(0, 0, 0, 0.09), 0 1px 1px rgba(0, 0, 0, 0.04);
+
+  /* Radii & Spacing Scale (rem-based for Dynamic Type scaling) */
+  --radius-xs: 0.375rem;
+  --radius-sm: 0.625rem;
+  --radius-md: 0.875rem;
+  --radius-lg: 1.125rem;
+  --radius-xl: 1.375rem;
+  --radius-pill: 9999px;
+
+  --header-height: 4rem;
+  --content-max: 86rem;
+}
+
+/* Dark Obsidian Theme */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  --bg-canvas: #0b0c10;
+  --bg-surface: #14161c;
+  --bg-surface-secondary: #191c24;
+  --bg-surface-tertiary: #222631;
+  --bg-hover: rgba(255, 255, 255, 0.055);
+  --bg-active: rgba(255, 255, 255, 0.1);
+  --bg-inset: rgba(120, 120, 128, 0.24);
+
+  --glass-chrome-bg: rgba(18, 20, 26, 0.76);
+  --glass-popover-bg: rgba(26, 29, 38, 0.88);
+  --glass-drawer-bg: rgba(20, 22, 29, 0.94);
+  --scrim-bg: rgba(0, 0, 0, 0.52);
+
+  --border-subtle: rgba(255, 255, 255, 0.082);
+  --border-strong: rgba(255, 255, 255, 0.16);
+  --border-catchlight: rgba(255, 255, 255, 0.12);
+
+  --text-primary: #f5f5f7;
+  --text-secondary: #c4c6ce;
+  --text-tertiary: #9598a3;
+  --text-quaternary: #6e717c;
+  --text-on-accent: #ffffff;
+
+  --accent: #0a84ff;
+  --accent-hover: #3399ff;
+  --accent-soft: rgba(10, 132, 255, 0.18);
+  --accent-ring: rgba(10, 132, 255, 0.45);
+
+  --positive: #30d158;
+  --positive-soft: rgba(48, 209, 88, 0.16);
+  --warning: #ff9f0a;
+  --warning-soft: rgba(255, 159, 10, 0.17);
+  --danger: #ff453a;
+  --danger-soft: rgba(255, 69, 58, 0.17);
+  --indigo: #7c7aff;
+  --indigo-soft: rgba(94, 92, 230, 0.2);
+  --teal: #64d2ff;
+  --teal-soft: rgba(100, 210, 255, 0.16);
+  --purple: #bf5af2;
+  --purple-soft: rgba(191, 90, 242, 0.18);
+
+  --shadow-card: 0 1px 1px rgba(0, 0, 0, 0.35), 0 10px 28px -10px rgba(0, 0, 0, 0.55);
+  --shadow-card-hover: 0 4px 12px rgba(0, 0, 0, 0.45), 0 16px 36px -10px rgba(0, 0, 0, 0.65);
+  --shadow-popover: 0 12px 32px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(255, 255, 255, 0.08);
+  --shadow-drawer: -16px 0 48px rgba(0, 0, 0, 0.62);
+  --shadow-pill: 0 2px 6px rgba(0, 0, 0, 0.4);
+}
+
+/* Accessibility: Reduced Transparency */
+@media (prefers-reduced-transparency: reduce) {
+  :root {
+    --glass-chrome-bg: #ffffff;
+    --glass-popover-bg: #ffffff;
+    --glass-drawer-bg: #ffffff;
+    --glass-blur-chrome: none;
+    --glass-blur-heavy: none;
+  }
+  :root[data-theme="dark"] {
+    --glass-chrome-bg: #14161c;
+    --glass-popover-bg: #191c24;
+    --glass-drawer-bg: #14161c;
+  }
+}
+
+/* Accessibility: Increased Contrast */
+@media (prefers-contrast: more) {
+  :root {
+    --border-subtle: rgba(0, 0, 0, 0.28);
+    --border-strong: rgba(0, 0, 0, 0.48);
+    --text-secondary: #1d1d1f;
+    --text-tertiary: #3a3a3c;
+    --glass-chrome-bg: #ffffff;
+    --glass-popover-bg: #ffffff;
+    --glass-drawer-bg: #ffffff;
+  }
+  :root[data-theme="dark"] {
+    --border-subtle: rgba(255, 255, 255, 0.32);
+    --border-strong: rgba(255, 255, 255, 0.55);
+    --text-secondary: #f5f5f7;
+    --text-tertiary: #d1d1d6;
+    --glass-chrome-bg: #14161c;
+    --glass-popover-bg: #191c24;
+    --glass-drawer-bg: #14161c;
+  }
+}

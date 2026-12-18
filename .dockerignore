@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.git/
+.env
+frontend/node_modules/
+frontend/dist/
+frontend/package-lock.json
+tests/
+*.log
+.DS_Store
